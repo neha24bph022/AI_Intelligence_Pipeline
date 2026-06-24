@@ -1,0 +1,72 @@
+[
+    {
+        "schemaVersion": "1.0",
+        "recordType": "STARTUP",
+        "source": {
+            "name": "startup_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "entityName": "OpenAI",
+            "description": "AI Research Company",
+            "employeeCount": null
+        },
+        "collectedAt": "2026-06-24T11:12:26.795046"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "STARTUP",
+        "source": {
+            "name": "startup_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "entityName": "Anthropic",
+            "description": "AI Safety Company",
+            "employeeCount": null
+        },
+        "collectedAt": "2026-06-24T11:12:26.795071"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "STARTUP",
+        "source": {
+            "name": "startup_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "entityName": "DeepMind",
+            "description": "AI Research Lab",
+            "employeeCount": null
+        },
+        "collectedAt": "2026-06-24T11:12:26.795077"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "STARTUP",
+        "source": {
+            "name": "startup_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "entityName": "NVIDIA",
+            "description": "AI Hardware Company",
+            "employeeCount": null
+        },
+        "collectedAt": "2026-06-24T11:12:26.795081"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "STARTUP",
+        "source": {
+            "name": "startup_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "entityName": "Mistral AI",
+            "description": "AI Model Company",
+            "employeeCount": null
+        },
+        "collectedAt": "2026-06-24T11:12:26.795084"
+    }
+]

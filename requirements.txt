@@ -1,0 +1,9 @@
+aiohttp
+beautifulsoup4
+pandas
+requests
+lxml
+python-dotenv
+pydantic
+openpyxl
+tenacity

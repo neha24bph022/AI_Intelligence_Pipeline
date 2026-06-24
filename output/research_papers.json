@@ -1,0 +1,1780 @@
+[
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "A Deep Reinforcement Learning Approach for Ramp Metering Based on Traffic Video Data",
+            "authors": [
+                "Bing Liu",
+                "Yu Tang",
+                "Yuxiong Ji",
+                "Yu Shen",
+                "Yuchuan Du"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.12104v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-09T05:08:41Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.283052"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Rethink AI-based Power Grid Control: Diving Into Algorithm Design",
+            "authors": [
+                "Xiren Zhou",
+                "Siqi Wang",
+                "Ruisheng Diao",
+                "Desong Bian",
+                "Jiahui Duan",
+                "Di Shi"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.13026v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-23T23:38:41Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.283232"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Fuzzy Commitments Offer Insufficient Protection to Biometric Templates Produced by Deep Learning",
+            "authors": [
+                "Danny Keller",
+                "Margarita Osadchy",
+                "Orr Dunkelman"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.13293v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-24T15:28:33Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.283351"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Generalization in portfolio-based algorithm selection",
+            "authors": [
+                "Maria-Florina Balcan",
+                "Tuomas Sandholm",
+                "Ellen Vitercik"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.13315v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-24T16:33:17Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.283472"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "I like fish, especially dolphins: Addressing Contradictions in Dialogue Modeling",
+            "authors": [
+                "Yixin Nie",
+                "Mary Williamson",
+                "Mohit Bansal",
+                "Douwe Kiela",
+                "Jason Weston"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.13391v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-24T18:47:49Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.283583"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Skeleton-based Approaches based on Machine Vision: A Survey",
+            "authors": [
+                "Jie Li",
+                "Binglin Li",
+                "Min Gao"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.12447v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-23T02:03:37Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.283685"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Overview of FPGA deep learning acceleration based on convolutional neural network",
+            "authors": [
+                "Simin Liu"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.12634v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-23T12:44:24Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.283771"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Modelling Human Routines: Conceptualising Social Practice Theory for Agent-Based Simulation",
+            "authors": [
+                "Rijk Mercuur",
+                "Virginia Dignum",
+                "Catholijn M. Jonker"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.11903v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-22T10:06:47Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.283862"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Dynamic-K Recommendation with Personalized Decision Boundary",
+            "authors": [
+                "Yan Gao",
+                "Jiafeng Guo",
+                "Yanyan Lan",
+                "Huaming Liao"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.13569v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-25T13:02:57Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.283958"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Compliance Generation for Privacy Documents under GDPR: A Roadmap for Implementing Automation and Machine Learning",
+            "authors": [
+                "David Restrepo Amariles",
+                "Aurore Clément Troussel",
+                "Rajaa El Hamdani"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.12718v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-23T14:46:51Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284050"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "PaXNet: Dental Caries Detection in Panoramic X-ray using Ensemble Transfer Learning and Capsule Classifier",
+            "authors": [
+                "Arman Haghanifar",
+                "Mahdiyar Molahasani Majdabadi",
+                "Seok-Bum Ko"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.13666v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-26T03:00:35Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284145"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Toward Compact Data from Big Data",
+            "authors": [
+                "Song-Kyoo",
+                "Kim"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.13677v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-26T04:45:40Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284227"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Towards sample-efficient episodic control with DAC-ML",
+            "authors": [
+                "Ismael T. Freire",
+                "Adrián F. Amil",
+                "Vasiliki Vouloutsi",
+                "Paul F. M. J. Verschure"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.13779v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-26T16:38:08Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284306"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Neural document expansion for ad-hoc information retrieval",
+            "authors": [
+                "Cheng Tang",
+                "Andrew Arnold"
+            ],
+            "paper_url": "http://arxiv.org/abs/2012.14005v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-12-27T20:00:08Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284377"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Devil is in the Edges: Learning Semantic Boundaries from Noisy Annotations",
+            "authors": [
+                "David Acuna",
+                "Amlan Kar",
+                "Sanja Fidler"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.07934v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-16T19:16:57Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284453"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "How to define co-occurrence in different domains of study?",
+            "authors": [
+                "Mathieu Roche"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.08010v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-16T23:16:56Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284522"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Decision Making with Machine Learning and ROC Curves",
+            "authors": [
+                "Kai Feng",
+                "Han Hong",
+                "Ke Tang",
+                "Jingyuan Wang"
+            ],
+            "paper_url": "http://arxiv.org/abs/1905.02810v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-05T08:01:23Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284598"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Feature Selection and Feature Extraction in Pattern Analysis: A Literature Review",
+            "authors": [
+                "Benyamin Ghojogh",
+                "Maria N. Samad",
+                "Sayema Asif Mashhadi",
+                "Tania Kapoor",
+                "Wahab Ali",
+                "Fakhri Karray",
+                "Mark Crowley"
+            ],
+            "paper_url": "http://arxiv.org/abs/1905.02845v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-07T23:41:34Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284684"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "AI-Powered Text Generation for Harmonious Human-Machine Interaction: Current State and Future Directions",
+            "authors": [
+                "Qiuyun Zhang",
+                "Bin Guo",
+                "Hao Wang",
+                "Yunji Liang",
+                "Shaoyang Hao",
+                "Zhiwen Yu"
+            ],
+            "paper_url": "http://arxiv.org/abs/1905.01984v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-01T23:26:38Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284762"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Conditioning LSTM Decoder and Bi-directional Attention Based Question Answering System",
+            "authors": [
+                "Heguang Liu"
+            ],
+            "paper_url": "http://arxiv.org/abs/1905.02019v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-02T01:07:20Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284868"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "2-bit Model Compression of Deep Convolutional Neural Network on ASIC Engine for Image Retrieval",
+            "authors": [
+                "Bin Yang",
+                "Lin Yang",
+                "Xiaochun Li",
+                "Wenhan Zhang",
+                "Hua Zhou",
+                "Yequn Zhang",
+                "Yongxiong Ren",
+                "Yinbo Shi"
+            ],
+            "paper_url": "http://arxiv.org/abs/1905.03362v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-08T21:48:42Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.284953"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Variable Neighborhood Search for the Bin Packing Problem with Compatible Categories",
+            "authors": [
+                "Luiz F. O. Moura Santos",
+                "Hugo T. Y. Yoshizaki",
+                "Claudio B. Cunha"
+            ],
+            "paper_url": "http://arxiv.org/abs/1905.03427v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-09T03:14:15Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285025"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Robust Federated Training via Collaborative Machine Teaching using Trusted Instances",
+            "authors": [
+                "Yufei Han",
+                "Xiangliang Zhang"
+            ],
+            "paper_url": "http://arxiv.org/abs/1905.02941v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-08T07:27:04Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285100"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Image Matters: Scalable Detection of Offensive and Non-Compliant Content / Logo in Product Images",
+            "authors": [
+                "Shreyansh Gandhi",
+                "Samrat Kokkula",
+                "Abon Chaudhuri",
+                "Alessandro Magnani",
+                "Theban Stanley",
+                "Behzad Ahmadi",
+                "Venkatesh Kandaswamy",
+                "Omer Ovenc",
+                "Shie Mannor"
+            ],
+            "paper_url": "http://arxiv.org/abs/1905.02234v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-06T18:35:28Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285185"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "ARCHANGEL: Tamper-proofing Video Archives using Temporal Content Hashes on the Blockchain",
+            "authors": [
+                "Tu Bui",
+                "Daniel Cooper",
+                "John Collomosse",
+                "Mark Bell",
+                "Alex Green",
+                "John Sheridan",
+                "Jez Higgins",
+                "Arindra Das",
+                "Jared Keller",
+                "Olivier Thereaux",
+                "Alan Brown"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.12059v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-26T21:59:02Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285277"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Semantic Referee: A Neural-Symbolic Framework for Enhancing Geospatial Semantic Segmentation",
+            "authors": [
+                "Marjan Alirezaie",
+                "Martin Längkvist",
+                "Michael Sioutis",
+                "Amy Loutfi"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.13196v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-30T12:44:22Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285351"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Relation-Shape Convolutional Neural Network for Point Cloud Analysis",
+            "authors": [
+                "Yongcheng Liu",
+                "Bin Fan",
+                "Shiming Xiang",
+                "Chunhong Pan"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.07601v3",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-16T11:28:51Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285430"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Contextual Aware Joint Probability Model Towards Question Answering System",
+            "authors": [
+                "Liu Yang",
+                "Lijing Song"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.08109v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-17T07:16:10Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285496"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Bayesian policy selection using active inference",
+            "authors": [
+                "Ozan Çatal",
+                "Johannes Nauta",
+                "Tim Verbelen",
+                "Pieter Simoens",
+                "Bart Dhoedt"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.08149v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-17T09:18:07Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285570"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Downhole Track Detection via Multiscale Conditional Generative Adversarial Nets",
+            "authors": [
+                "Jia Li",
+                "Xing Wei",
+                "Guoqiang Yang",
+                "Xiao Sun",
+                "Changliang Li"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.08177v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-17T10:50:37Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285644"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Exploration of Self-Propelling Droplets Using a Curiosity Driven Robotic Assistant",
+            "authors": [
+                "Jonathan Grizou",
+                "Laurie J. Points",
+                "Abhishek Sharma",
+                "Leroy Cronin"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.12635v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-22T22:17:34Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285716"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Unsupervised Data Augmentation for Consistency Training",
+            "authors": [
+                "Qizhe Xie",
+                "Zihang Dai",
+                "Eduard Hovy",
+                "Minh-Thang Luong",
+                "Quoc V. Le"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.12848v6",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-29T17:56:59Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285792"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Challenges of Real-World Reinforcement Learning",
+            "authors": [
+                "Gabriel Dulac-Arnold",
+                "Daniel Mankowitz",
+                "Todd Hester"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.12901v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-29T18:40:15Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285863"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Coevo: a collaborative design platform with artificial agents",
+            "authors": [
+                "Gerard Serra",
+                "David Miralles"
+            ],
+            "paper_url": "http://arxiv.org/abs/1904.13333v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-04-30T15:55:34Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.285931"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "GazeCorrection:Self-Guided Eye Manipulation in the wild using Self-Supervised Generative Adversarial Networks",
+            "authors": [
+                "Jichao Zhang",
+                "Meng Sun",
+                "Jingjing Chen",
+                "Hao Tang",
+                "Yan Yan",
+                "Xueying Qin",
+                "Nicu Sebe"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.00805v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-03T13:43:01Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286018"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "From Words to Sentences: A Progressive Learning Approach for Zero-resource Machine Translation with Visual Pivots",
+            "authors": [
+                "Shizhe Chen",
+                "Qin Jin",
+                "Jianlong Fu"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.00872v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-03T15:28:48Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286088"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Neural networks grown and self-organized by noise",
+            "authors": [
+                "Guruprasad Raghavan",
+                "Matt Thomson"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01039v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-03T19:33:39Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286158"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Analysis and Improvement of Adversarial Training in DQN Agents With Adversarially-Guided Exploration (AGE)",
+            "authors": [
+                "Vahid Behzadan",
+                "William Hsu"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01119v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-03T23:31:25Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286225"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Adversarial Exploitation of Policy Imitation",
+            "authors": [
+                "Vahid Behzadan",
+                "William Hsu"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01121v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-03T23:38:33Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286294"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Sequential Triggers for Watermarking of Deep Reinforcement Learning Policies",
+            "authors": [
+                "Vahid Behzadan",
+                "William Hsu"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01126v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-03T23:42:44Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286365"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Rapidly-Exploring Quotient-Space Trees: Motion Planning using Sequential Simplifications",
+            "authors": [
+                "Andreas Orthey",
+                "Marc Toussaint"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01350v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-04T11:23:38Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286435"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Autonomous Reinforcement Learning of Multiple Interrelated Tasks",
+            "authors": [
+                "Vieri Giuliano Santucci",
+                "Gianluca Baldassarre",
+                "Emilio Cartoni"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01374v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-04T12:30:04Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286509"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Hierarchical Decision Making by Generating and Following Natural Language Instructions",
+            "authors": [
+                "Hengyuan Hu",
+                "Denis Yarats",
+                "Qucheng Gong",
+                "Yuandong Tian",
+                "Mike Lewis"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.00744v5",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-03T12:28:50Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286587"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "RL4health: Crowdsourcing Reinforcement Learning for Knee Replacement Pathway Optimization",
+            "authors": [
+                "Hao Lu",
+                "Mengdi Wang"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01407v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-24T22:12:02Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286728"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Knowledge-augmented Column Networks: Guiding Deep Learning with Advice",
+            "authors": [
+                "Mayukh Das",
+                "Devendra Singh Dhami",
+                "Yang Yu",
+                "Gautam Kunapuli",
+                "Sriraam Natarajan"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01432v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-05-31T21:09:21Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286897"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Options as responses: Grounding behavioural hierarchies in multi-agent RL",
+            "authors": [
+                "Alexander Sasha Vezhnevets",
+                "Yuhuai Wu",
+                "Remi Leblond",
+                "Joel Z. Leibo"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01470v3",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-04T14:18:47Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.286983"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Embedded hyper-parameter tuning by Simulated Annealing",
+            "authors": [
+                "Matteo Fischetti",
+                "Matteo Stringher"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01504v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-04T15:14:36Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287054"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Privacy-preserving Crowd-guided AI Decision-making in Ethical Dilemmas",
+            "authors": [
+                "Teng Wang",
+                "Jun Zhao",
+                "Han Yu",
+                "Jinyan Liu",
+                "Xinyu Yang",
+                "Xuebin Ren",
+                "Shuyu Shi"
+            ],
+            "paper_url": "http://arxiv.org/abs/1906.01562v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2019-06-04T16:27:47Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287135"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Fair Classification via Unconstrained Optimization",
+            "authors": [
+                "Ibrahim Alabdulmohsin"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.14621v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-21T11:29:05Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287204"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Unlucky Explorer: A Complete non-Overlapping Map Exploration",
+            "authors": [
+                "Mohammad Sina Kiarostami",
+                "Saleh Khalaj Monfared",
+                "Mohammadreza Daneshvaramoli",
+                "Ali Oliayi",
+                "Negar Yousefian",
+                "Dara Rahmati",
+                "Saeid Gorgin"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.14156v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-28T17:19:24Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287299"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Algorithm Selection Framework for Cyber Attack Detection",
+            "authors": [
+                "Marc Chalé",
+                "Nathaniel D. Bastian",
+                "Jeffery Weir"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.14230v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-28T18:49:29Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287372"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Efficient AutoML Pipeline Search with Matrix and Tensor Factorization",
+            "authors": [
+                "Chengrun Yang",
+                "Jicong Fan",
+                "Ziyang Wu",
+                "Madeleine Udell"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04216v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-07T18:08:48Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287446"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Randomized Policy Learning for Continuous State and Action MDPs",
+            "authors": [
+                "Hiteshi Sharma",
+                "Rahul Jain"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04331v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-08T02:49:47Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287518"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "An ASP approach for reasoning in a concept-aware multipreferential lightweight DL",
+            "authors": [
+                "Laura Giordano",
+                "Daniele Theseider Dupré"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04387v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-08T07:15:38Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287686"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "CAST: A Correlation-based Adaptive Spectral Clustering Algorithm on Multi-scale Data",
+            "authors": [
+                "Xiang Li",
+                "Ben Kao",
+                "Caihua Shan",
+                "Dawei Yin",
+                "Martin Ester"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04435v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-08T09:46:35Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287768"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Learning under Invariable Bayesian Safety",
+            "authors": [
+                "Gal Bahar",
+                "Omer Ben-Porat",
+                "Kevin Leyton-Brown",
+                "Moshe Tennenholtz"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04497v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-08T12:07:59Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287849"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Policy-focused Agent-based Modeling using RL Behavioral Models",
+            "authors": [
+                "Osonde A. Osoba",
+                "Raffaele Vardavas",
+                "Justin Grana",
+                "Rushil Zutshi",
+                "Amber Jaycocks"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.05048v3",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-09T04:55:07Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.287926"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Supervised Whole DAG Causal Discovery",
+            "authors": [
+                "Hebi Li",
+                "Qi Xiao",
+                "Jin Tian"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04697v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-08T15:53:20Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288010"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "CycleGT: Unsupervised Graph-to-Text and Text-to-Graph Generation via Cycle Training",
+            "authors": [
+                "Qipeng Guo",
+                "Zhijing Jin",
+                "Xipeng Qiu",
+                "Weinan Zhang",
+                "David Wipf",
+                "Zheng Zhang"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04702v3",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-08T15:59:00Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288095"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Principles to Practices for Responsible AI: Closing the Gap",
+            "authors": [
+                "Daniel Schiff",
+                "Bogdana Rakova",
+                "Aladdin Ayesh",
+                "Anat Fanti",
+                "Michael Lennon"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04707v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-08T16:04:44Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288170"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Mathematical Reasoning via Self-supervised Skip-tree Training",
+            "authors": [
+                "Markus N. Rabe",
+                "Dennis Lee",
+                "Kshitij Bansal",
+                "Christian Szegedy"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04757v3",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-08T17:12:08Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288247"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Reinforcement Learning for Multi-Product Multi-Node Inventory Management in Supply Chains",
+            "authors": [
+                "Nazneen N Sultana",
+                "Hardik Meisheri",
+                "Vinita Baniwal",
+                "Somjit Nath",
+                "Balaraman Ravindran",
+                "Harshad Khadilkar"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04037v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-07T04:02:59Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288329"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "An Empirical Meta-analysis of the Life Sciences (Linked?) Open Data on the Web",
+            "authors": [
+                "Maulik R. Kamdar",
+                "Mark A. Musen"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.04161v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-07T14:26:32Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288394"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "DeepFair: Deep Learning for Improving Fairness in Recommender Systems",
+            "authors": [
+                "Jesús Bobadilla",
+                "Raúl Lara-Cabrera",
+                "Ángel González-Prieto",
+                "Fernando Ortega"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.05255v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-09T13:39:38Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288468"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Towards United Reasoning for Automatic Induction in Isabelle/HOL",
+            "authors": [
+                "Yutaka Nagashima"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.12737v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-25T08:30:05Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288533"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "BHN: A Brain-like Heterogeneous Network",
+            "authors": [
+                "Tao Liu"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.12826v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-26T16:02:38Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288600"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Applying Evolutionary Metaheuristics for Parameter Estimation of Individual-Based Models",
+            "authors": [
+                "Antonio Prestes García",
+                "Alfonso Rodríguez-Patón"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.12841v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-24T07:48:27Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288668"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "GoChat: Goal-oriented Chatbots with Hierarchical Reinforcement Learning",
+            "authors": [
+                "Jianfeng Liu",
+                "Feiyang Pan",
+                "Ling Luo"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.11729v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-24T12:14:19Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288741"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Breiman's \"Two Cultures\" Revisited and Reconciled",
+            "authors": [
+                "Subhadeep",
+                "Mukhopadhyay",
+                "Kaijun Wang"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.13596v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-27T19:02:56Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288825"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Opportunistic Multi-aspect Fairness through Personalized Re-ranking",
+            "authors": [
+                "Nasim Sonboli",
+                "Farzad Eskandanian",
+                "Robin Burke",
+                "Weiwen Liu",
+                "Bamshad Mobasher"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.12974v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-21T04:25:20Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288906"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Learning LWF Chain Graphs: an Order Independent Algorithm",
+            "authors": [
+                "Mohammad Ali Javidian",
+                "Marco Valtorta",
+                "Pooyan Jamshidi"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.14037v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-27T01:05:49Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.288974"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Chat as Expected: Learning to Manipulate Black-box Neural Dialogue Models",
+            "authors": [
+                "Haochen Liu",
+                "Zhiwei Wang",
+                "Tyler Derr",
+                "Jiliang Tang"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.13170v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-27T05:34:12Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289048"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Beware the evolving 'intelligent' web service! An integration architecture tactic to guard AI-first components",
+            "authors": [
+                "Alex Cummaudo",
+                "Scott Barnett",
+                "Rajesh Vasa",
+                "John Grundy",
+                "Mohamed Abdelrazek"
+            ],
+            "paper_url": "http://arxiv.org/abs/2005.13186v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-05-27T06:15:18Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289122"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "From Probability to Consilience: How Explanatory Values Implement Bayesian Reasoning",
+            "authors": [
+                "Zachary Wojtowicz",
+                "Simon DeDeo"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.02359v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-03T16:11:45Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289191"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Fairness-Aware Explainable Recommendation over Knowledge Graphs",
+            "authors": [
+                "Zuohui Fu",
+                "Yikun Xian",
+                "Ruoyuan Gao",
+                "Jieyu Zhao",
+                "Qiaoying Huang",
+                "Yingqiang Ge",
+                "Shuyuan Xu",
+                "Shijie Geng",
+                "Chirag Shah",
+                "Yongfeng Zhang",
+                "Gerard de Melo"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.02046v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-03T05:04:38Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289281"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "An ExpTime Upper Bound for $\\mathcal{ALC}$ with Integers (Extended Version)",
+            "authors": [
+                "Nadia Labai",
+                "Magdalena Ortiz",
+                "Mantas Šimkus"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.02078v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-03T07:28:39Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289349"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "A Mixed Initiative Semantic Web Framework for Process Composition",
+            "authors": [
+                "Jinghai Rao",
+                "Dimitar Dimitrov",
+                "Paul Hofmann",
+                "Norman Sadeh"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.02168v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-03T11:02:31Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289421"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "A novel approach for multi-agent cooperative pursuit to capture grouped evaders",
+            "authors": [
+                "Muhammad Zuhair Qadir",
+                "Songhao Piao",
+                "Haiyang Jiang",
+                "Mohammed El Habib Souidi"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.01022v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-01T15:39:58Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289501"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Invariant Policy Optimization: Towards Stronger Generalization in Reinforcement Learning",
+            "authors": [
+                "Anoopkumar Sonar",
+                "Vincent Pacelli",
+                "Anirudha Majumdar"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.01096v3",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-01T17:28:19Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289573"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Revisiting Bounded-Suboptimal Safe Interval Path Planning",
+            "authors": [
+                "Konstantin Yakovlev",
+                "Anton Andreychuk",
+                "Roni Stern"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.01195v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-01T18:42:52Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289642"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Coordinating Multiagent Industrial Symbiosis",
+            "authors": [
+                "Vahid Yazdanpanah",
+                "Devrim Murat Yazan",
+                "W. Henk M. Zijm"
+            ],
+            "paper_url": "http://arxiv.org/abs/2006.01784v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-06-02T17:05:43Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289710"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Towards Ranking-based Semantics for Abstract Argumentation using Conditional Logic Semantics",
+            "authors": [
+                "Kenneth Skiba",
+                "Matthias Thimm"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.02735v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-05T08:34:16Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289777"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "EasyRL: A Simple and Extensible Reinforcement Learning Framework",
+            "authors": [
+                "Neil Hulbert",
+                "Sam Spillers",
+                "Brandon Francis",
+                "James Haines-Temons",
+                "Ken Gil Romero",
+                "Benjamin De Jager",
+                "Sam Wong",
+                "Kevin Flora",
+                "Bowei Huang",
+                "Athirai A. Irissappane"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.01700v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-04T17:02:56Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289861"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "The Emergence of Adversarial Communication in Multi-Agent Reinforcement Learning",
+            "authors": [
+                "Jan Blumenkamp",
+                "Amanda Prorok"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.02616v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-06T12:48:08Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.289933"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Deep Reinforcement Learning for Tactile Robotics: Learning to Type on a Braille Keyboard",
+            "authors": [
+                "Alex Church",
+                "John Lloyd",
+                "Raia Hadsell",
+                "Nathan F. Lepora"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.02646v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-06T13:29:05Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290007"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "eclingo: A solver for Epistemic Logic Programs",
+            "authors": [
+                "Pedro Cabalar",
+                "Jorge Fandinno",
+                "Javier Garea",
+                "Javier Romero",
+                "Torsten Schaub"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.02018v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-05T09:32:05Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290086"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Axiom-based Grad-CAM: Towards Accurate Visualization and Explanation of CNNs",
+            "authors": [
+                "Ruigang Fu",
+                "Qingyong Hu",
+                "Xiaohu Dong",
+                "Yulan Guo",
+                "Yinghui Gao",
+                "Biao Li"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.02312v4",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-05T18:42:33Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290166"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "COVID-19 in differential diagnosis of online symptom assessments",
+            "authors": [
+                "Anitha Kannan",
+                "Richard Chen",
+                "Vignesh Venkataraman",
+                "Geoffrey J. Tso",
+                "Xavier Amatriain"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.03323v3",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-07T18:10:42Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290240"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Wikidata Constraints on MARS (Extended Technical Report)",
+            "authors": [
+                "David L. Martin",
+                "Peter F. Patel-Schneider"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.03900v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-10T04:49:02Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290306"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Purely Bayesian counterfactuals versus Newcomb's paradox",
+            "authors": [
+                "Lê Nguyên Hoang"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.04256v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-10T16:56:48Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290372"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Fault-Tolerant Control of Degrading Systems with On-Policy Reinforcement Learning",
+            "authors": [
+                "Ibrahim Ahmed",
+                "Marcos Quiñones-Grueiro",
+                "Gautam Biswas"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.04407v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-10T20:42:59Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290445"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "SMT-based Safety Verification of Parameterised Multi-Agent Systems",
+            "authors": [
+                "Paolo Felli",
+                "Alessandro Gianola",
+                "Marco Montali"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.04774v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-11T15:24:05Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290516"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Learning abstract structure for drawing by efficient motor program induction",
+            "authors": [
+                "Lucas Y. Tian",
+                "Kevin Ellis",
+                "Marta Kryven",
+                "Joshua B. Tenenbaum"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.03519v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-08T13:31:14Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290592"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Distributed Deep Reinforcement Learning for Functional Split Control in Energy Harvesting Virtualized Small Cells",
+            "authors": [
+                "Dagnachew Azene Temesgene",
+                "Marco Miozzo",
+                "Deniz Gündüz",
+                "Paolo Dini"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.04105v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-07T12:27:01Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290671"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Proof-Carrying Plans: a Resource Logic for AI Planning",
+            "authors": [
+                "Alasdair Hill",
+                "Ekaterina Komendantskaya",
+                "Ronald P. A. Petrick"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.04165v2",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-10T14:45:52Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290752"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Risk-Sensitive Markov Decision Processes with Combined Metrics of Mean and Variance",
+            "authors": [
+                "Li Xia"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.03707v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-09T10:35:35Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290831"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Neural Manipulation Planning on Constraint Manifolds",
+            "authors": [
+                "Ahmed H. Qureshi",
+                "Jiangeng Dong",
+                "Austin Choe",
+                "Michael C. Yip"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.03787v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-09T18:58:10Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290908"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Metaheuristics for the operating theater planning and scheduling: A systematic review",
+            "authors": [
+                "Amirhossein Moosavi",
+                "Onur Ozturk"
+            ],
+            "paper_url": "http://arxiv.org/abs/2008.04970v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-08-11T19:13:31Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.290980"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Sistema experto para el diagnóstico de enfermedades y plagas en los cultivos del arroz, tabaco, tomate, pimiento, maíz, pepino y frijol",
+            "authors": [
+                "Ing. Yosvany Medina Carbó",
+                "MSc. Iracely Milagros Santana Ges",
+                "Lic. Saily Leo González"
+            ],
+            "paper_url": "http://arxiv.org/abs/2007.11038v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-07-21T18:39:37Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.291051"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "RESEARCH_PAPER",
+        "content": {
+            "title": "Transfer Deep Reinforcement Learning-enabled Energy Management Strategy for Hybrid Tracked Vehicle",
+            "authors": [
+                "Xiaowei Guo",
+                "Teng Liu",
+                "Bangbei Tang",
+                "Xiaolin Tang",
+                "Jinwei Zhang",
+                "Wenhao Tan",
+                "Shufeng Jin"
+            ],
+            "paper_url": "http://arxiv.org/abs/2007.08690v1",
+            "github_url": null,
+            "github_stars": 0,
+            "published_date": "2020-07-16T23:39:34Z"
+        },
+        "collectedAt": "2026-06-24T11:06:30.291134"
+    }
+]

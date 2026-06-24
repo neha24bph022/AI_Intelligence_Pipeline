@@ -1,0 +1,72 @@
+[
+    {
+        "schemaVersion": "1.0",
+        "recordType": "PRODUCT",
+        "source": {
+            "name": "product_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "productName": "ChatGPT",
+            "startupName": "OpenAI",
+            "pricingModel": "FREEMIUM"
+        },
+        "collectedAt": "2026-06-24T16:43:41.626944"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "PRODUCT",
+        "source": {
+            "name": "product_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "productName": "Claude",
+            "startupName": "Anthropic",
+            "pricingModel": "FREEMIUM"
+        },
+        "collectedAt": "2026-06-24T16:43:41.627003"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "PRODUCT",
+        "source": {
+            "name": "product_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "productName": "Gemini",
+            "startupName": "Google",
+            "pricingModel": "FREE"
+        },
+        "collectedAt": "2026-06-24T16:43:41.627010"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "PRODUCT",
+        "source": {
+            "name": "product_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "productName": "Copilot",
+            "startupName": "Microsoft",
+            "pricingModel": "PAID"
+        },
+        "collectedAt": "2026-06-24T16:43:41.627015"
+    },
+    {
+        "schemaVersion": "1.0",
+        "recordType": "PRODUCT",
+        "source": {
+            "name": "product_dataset",
+            "url": "https://example.com"
+        },
+        "content": {
+            "productName": "Midjourney",
+            "startupName": "Midjourney",
+            "pricingModel": "PAID"
+        },
+        "collectedAt": "2026-06-24T16:43:41.627019"
+    }
+]

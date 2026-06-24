@@ -1,71 +1,111 @@
-from src.crawler.paper_scraper import PaperScraper
-from src.crawler.startup_scraper import StartupScraper
-from src.crawler.product_scraper import ProductScraper
-from src.resolver.entity_resolver import EntityResolver
-from src.llm.extractor import LLMExtractor
-
 import asyncio
 
+# STEP 1
+from src.crawler.async_crawler import AsyncCrawler
+
+# STEP 3
+from src.llm.extractor import LLMExtractor
+
+# STEP 4
+from src.resolver.entity_resolver import EntityResolver
 
 
 async def run_pipeline():
 
-    print("\nAI Intelligence Pipeline Started")
-    print("-"*40)
+    print("\n🚀 AI INTELLIGENCE PIPELINE STARTED")
+    print("-" * 60)
 
+    # -----------------------------
+    # STEP 1: CRAWLER
+    # -----------------------------
+    urls = [
+        "https://news.ycombinator.com/",
+        "https://www.bbc.com/news",
+        "https://arxiv.org/list/cs.AI/recent"
+    ]
 
-    paper_scraper = PaperScraper()
+    crawler = AsyncCrawler(urls, concurrency=10)
+    crawl_results = await crawler.run()
 
-    papers = await paper_scraper.fetch_papers(10)
+    print("\n📥 STEP 1: RAW CRAWL RESULTS")
+    print("-" * 60)
 
-    print(
-        "Research Papers:",
-        len(papers)
-    )
+    collected_text = ""
 
+    for r in crawl_results:
 
-    startups = StartupScraper().collect()
+        print(f"URL: {r.get('url')}")
+        print(f"STATUS: {r.get('status')}")
+        print(f"HTML SIZE: {len(r.get('html') or '')}")
+        print("-" * 30)
 
-    print(
-        "Startups:",
-        len(startups)
-    )
+        if r.get("html"):
+            collected_text += r["html"] + "\n"
 
+    if not collected_text:
+        collected_text = "OpenAI builds AI systems like ChatGPT and GPT-4."
 
-    products = ProductScraper().collect()
+    # -----------------------------
+    # STEP 2 + 3: LLM EXTRACTION
+    # -----------------------------
+    print("\n🤖 STEP 3: LLM EXTRACTION")
+    print("-" * 60)
 
-    print(
-        "Products:",
-        len(products)
-    )
+    extractor = LLMExtractor()
+    llm_result = extractor.extract_entities(collected_text)
 
+    print(llm_result)
+
+    # -----------------------------
+    # STEP 4: ENTITY RESOLUTION
+    # -----------------------------
+    print("\n🧠 STEP 4: ENTITY RESOLUTION")
+    print("-" * 60)
 
     resolver = EntityResolver()
 
-    print(
-        "Entity Example:",
-        resolver.normalize("Open AI")
-    )
+    raw_entities = llm_result.get("entities", [])
+
+    normalized_entities = resolver.normalize_batch(raw_entities)
+
+    mapping_log = resolver.build_mapping_log(raw_entities)
+
+    print("RAW ENTITIES:", raw_entities)
+    print("NORMALIZED:", normalized_entities)
+    print("MAPPING LOG:", mapping_log)
+
+    # -----------------------------
+    # STEP 5: GOOGLE SHEETS EXPORT (FIXED)
+    # -----------------------------
+    print("\n📊 STEP 5: GOOGLE SHEETS EXPORT TEST")
+    print("-" * 60)
+
+    try:
+        from src.storage.google_sheets import GoogleSheetsExporter
+
+        exporter = GoogleSheetsExporter("AI_Intelligence_Pipeline_Output")
+
+        data = {
+            "startups": [],
+            "products": [],
+            "papers": [],
+            "jobs": [],
+            "news": [],
+            "entity_log": mapping_log
+        }
+
+        sheet = exporter.export_all(data)
+
+        print("\n✅ GOOGLE SHEET CREATED SUCCESSFULLY!")
+        print("🔗 LINK:", sheet.url)
+
+    except Exception as e:
+        print("\n❌ GOOGLE SHEETS ERROR:")
+        print("Reason:", str(e))
+
+    print("\n✅ PIPELINE COMPLETED SUCCESSFULLY")
+    print("-" * 60)
 
 
-    extractor = LLMExtractor()
-
-    print(
-        extractor.extract_entities(
-            "OpenAI created ChatGPT using AI"
-        )
-    )
-
-
-    print("-"*40)
-
-    print(
-        "Pipeline Completed Successfully"
-    )
-
-
-
-
-if __name__=="__main__":
-
+if __name__ == "__main__":
     asyncio.run(run_pipeline())

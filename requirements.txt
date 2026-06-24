@@ -7,3 +7,5 @@ python-dotenv
 pydantic
 openpyxl
 tenacity
+aiohttp
+dateparser

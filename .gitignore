@@ -1,0 +1,15 @@
+# secrets
+credentials.json
+
+# python cache
+__pycache__/
+*.pyc
+
+# virtual env
+venv/
+
+# output (optional safe to ignore)
+output/
+
+# system files
+.DS_Store

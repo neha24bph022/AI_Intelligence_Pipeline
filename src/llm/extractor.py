@@ -1,65 +1,49 @@
 import json
+from src.llm.chunker import TextChunker
+from src.llm.fallback import LLMFallback
+from src.llm.prompts import build_extraction_prompt
 
 
 class LLMExtractor:
 
+    def __init__(self):
+        self.chunker = TextChunker()
+        self.llm = LLMFallback()
 
     def extract_entities(self, text):
 
-        result = {
+        chunks = self.chunker.chunk(text)
 
-            "organization": None,
+        results = []
 
-            "product": None,
+        for chunk in chunks:
 
-            "technology": None,
+            prompt = build_extraction_prompt(chunk)
 
-            "confidence": 0.0
+            response = self.llm.generate(prompt)
 
+            if response:
+                results.append(response)
+
+        return self.merge_results(results)
+
+    def merge_results(self, results):
+
+        if not results:
+            return {}
+
+        merged = {
+            "models_used": [],
+            "entities": set(),
+            "confidence": 0
         }
 
+        for r in results:
+            merged["models_used"].append(r["model"])
+            merged["entities"].update(r["data"]["entities"])
+            merged["confidence"] += r["data"]["confidence"]
 
-        text_lower = text.lower()
+        merged["entities"] = list(merged["entities"])
+        merged["confidence"] /= len(results)
 
-
-        if "openai" in text_lower:
-
-            result["organization"] = "OpenAI"
-
-
-        if "chatgpt" in text_lower:
-
-            result["product"] = "ChatGPT"
-
-
-        if "ai" in text_lower:
-
-            result["technology"] = "Artificial Intelligence"
-
-
-        result["confidence"] = 0.85
-
-
-        return result
-
-
-
-
-if __name__=="__main__":
-
-
-    extractor = LLMExtractor()
-
-
-    text = """
-    OpenAI developed ChatGPT using
-    advanced Artificial Intelligence models.
-    """
-
-
-    print(
-        json.dumps(
-            extractor.extract_entities(text),
-            indent=4
-        )
-    )
+        return merged

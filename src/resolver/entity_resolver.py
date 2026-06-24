@@ -1,65 +1,94 @@
-class EntityResolver:
+import re
 
+
+class EntityResolver:
 
     def __init__(self):
 
-        self.mapping = {
-
-            "open ai":"OpenAI",
-
-            "openai inc":"OpenAI",
-
-            "openai":"OpenAI",
-
-            "google deepmind":"DeepMind",
-
-            "deepmind":"DeepMind",
-
-            "anthropic ai":"Anthropic",
-
-            "anthropic":"Anthropic"
-
+        # Canonical database (mock 50 AI companies subset)
+        self.canonical_entities = {
+            "openai": "OpenAI",
+            "google": "Google",
+            "meta": "Meta",
+            "microsoft": "Microsoft",
+            "deepmind": "DeepMind",
+            "anthropic": "Anthropic",
+            "nvidia": "Nvidia",
+            "apple": "Apple",
+            "amazon": "Amazon",
+            "tesla": "Tesla"
         }
 
+    # -----------------------------
+    # CLEAN TEXT
+    # -----------------------------
+    def clean(self, text):
+        return re.sub(r"[^a-zA-Z0-9 ]", "", text).lower().strip()
 
+    # -----------------------------
+    # FUZZY MATCH LOGIC (simple version)
+    # -----------------------------
+    def match_entity(self, text):
 
-    def normalize(self, name):
+        cleaned = self.clean(text)
 
+        # direct match
+        for key in self.canonical_entities:
 
-        key = name.lower().strip()
+            if key in cleaned:
+                return self.canonical_entities[key]
 
+        # partial word matching
+        words = cleaned.split()
 
-        return self.mapping.get(
-            key,
-            name
-        )
+        for word in words:
+            if word in self.canonical_entities:
+                return self.canonical_entities[word]
 
+        return text.strip()
 
+    # -----------------------------
+    # NORMALIZE SINGLE ENTITY
+    # -----------------------------
+    def normalize(self, entity_name):
 
+        if not entity_name:
+            return None
 
-if __name__=="__main__":
+        return self.match_entity(entity_name)
 
+    # -----------------------------
+    # NORMALIZE LIST OF ENTITIES
+    # -----------------------------
+    def normalize_batch(self, entities):
 
-    resolver = EntityResolver()
+        if not entities:
+            return []
 
+        normalized = []
 
-    tests=[
+        for e in entities:
+            norm = self.normalize(e)
 
-        "Open AI",
+            if norm not in normalized:
+                normalized.append(norm)
 
-        "OpenAI Inc",
+        return normalized
 
-        "deepmind",
+    # -----------------------------
+    # ENTITY MAPPING LOG (IMPORTANT FOR ASSIGNMENT)
+    # -----------------------------
+    def build_mapping_log(self, raw_entities):
 
-        "Anthropic AI"
+        log = []
 
-    ]
+        for entity in raw_entities:
 
+            canonical = self.normalize(entity)
 
-    for t in tests:
+            log.append({
+                "raw": entity,
+                "canonical": canonical
+            })
 
-        print(
-            t,
-            "->",
-            resolver.normalize(t)
-        )
+        return log
